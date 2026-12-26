@@ -6,6 +6,6 @@
   // The website itself. Only /api/ runs code, so page views don't use the free request limit.
   "assets": { "directory": "./web/dist", "binding": "ASSETS", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
   // Paste the id that "npx wrangler d1 create tts-stats" prints.
-  "d1_databases": [{ "binding": "DB", "database_name": "tts-stats", "database_id": "00000000-0000-0000-0000-000000000000" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "tts-stats", "database_id": "9a72baf8-574b-4243-b7d6-60d36f0ac693" }],
   "triggers": { "crons": ["23 9 * * *"] }
 }
