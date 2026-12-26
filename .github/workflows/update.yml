@@ -1,0 +1,44 @@
+name: Update forecasts
+on:
+  schedule:
+    - cron: "11 1,5,9,13,17,21 * * *"      # every 4 hours
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: update, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - uses: actions/cache@v4                # past seasons don't change, so they download once
+        with: { path: data/raw, key: "raw-${{ github.run_id }}", restore-keys: raw- }
+      - run: pip install -r requirements.txt
+      - run: python engine/build.py
+      - run: python -m pytest -q engine/tests -k "add_up or elo or soccer or series"
+      - name: Check the forecast log only grew
+        run: |
+          f=log/games.csv
+          if git cat-file -e "HEAD:$f" 2>/dev/null; then
+            git show "HEAD:$f" > /tmp/old.csv
+            cmp -s -n "$(stat -c %s /tmp/old.csv)" /tmp/old.csv "$f" || { echo "::error::Published forecasts were changed. Nothing was saved."; exit 1; }
+          fi
+      - name: Save
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add log web/public/data
+          git diff --cached --quiet || { git commit -m "Update forecasts"; git pull --rebase; git push; }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Publish the site
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VITE_SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          npm ci
+          npm run build
+          npx wrangler deploy
