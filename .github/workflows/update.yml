@@ -31,14 +31,4 @@ jobs:
           git config user.email "forecast-bot@users.noreply.github.com"
           git add log web/public/data
           git diff --cached --quiet || { git commit -m "Update forecasts"; git pull --rebase; git push; }
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - name: Publish the site
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          VITE_SITE_URL: ${{ vars.SITE_URL }}
-        run: |
-          npm ci
-          npm run build
-          npx wrangler deploy
+# Cloudflare rebuilds and publishes the site by itself after every push (Workers Builds).
