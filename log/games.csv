@@ -220,3 +220,34 @@ made_at,league,game_id,start,home,away,p_home,p_draw
 2026-12-27T16:03Z,nhl,2026020628,2026-12-30T00:00Z,Lightning,Predators,0.575,0.0
 2026-12-27T16:03Z,nhl,2026020630,2026-12-30T00:00Z,Penguins,Hurricanes,0.322,0.0
 2026-12-27T16:03Z,nhl,2026020631,2026-12-30T01:00Z,Blackhawks,Golden Knights,0.368,0.0
+2026-12-27T21:25Z,nhl,2026020637,2026-12-30T21:00Z,Islanders,Capitals,0.476,0.0
+2026-12-27T21:25Z,epl,26-27-prem-everton-vs-manchester-city,2026-12-29T20:15Z,Everton,Man City,0.172,0.229
+2026-12-27T21:25Z,epl,26-27-prem-coventry-city-vs-brentford,2026-12-30T19:30Z,Coventry City,Brentford,0.185,0.236
+2026-12-27T21:25Z,epl,26-27-prem-crystal-palace-vs-afc-bournemouth,2026-12-30T19:30Z,Crystal Palace,Bournemouth,0.291,0.274
+2026-12-27T21:25Z,epl,26-27-prem-fulham-vs-arsenal,2026-12-30T19:30Z,Fulham,Arsenal,0.139,0.205
+2026-12-27T21:25Z,epl,26-27-prem-manchester-united-vs-sunderland,2026-12-30T19:30Z,Man Utd,Sunderland,0.52,0.256
+2026-12-27T21:25Z,epl,26-27-prem-newcastle-united-vs-nottingham-forest,2026-12-30T19:30Z,Newcastle,Nott'm Forest,0.509,0.259
+2026-12-27T21:25Z,epl,26-27-prem-aston-villa-vs-liverpool,2026-12-30T20:15Z,Aston Villa,Liverpool,0.419,0.276
+2026-12-27T21:25Z,epl,26-27-prem-ipswich-town-vs-chelsea,2026-12-30T20:15Z,Ipswich Town,Chelsea,0.194,0.242
+2026-12-27T21:25Z,cfb,401874427,2026-12-30T16:30Z,Auburn,Louisville,0.582,0.0
+2026-12-27T21:25Z,cfb,401874428,2026-12-30T20:00Z,Kentucky,Penn State,0.479,0.0
+2026-12-27T21:25Z,mbb,401925736,2026-12-30T17:00Z,Michigan,Toledo,0.947,0.0
+2026-12-27T21:25Z,mbb,401911837,2026-12-30T18:00Z,Western Carolina,Chattanooga,0.724,0.0
+2026-12-27T21:25Z,mbb,401918097,2026-12-30T19:00Z,Notre Dame,Stanford,0.615,0.0
+2026-12-27T21:25Z,mbb,401921271,2026-12-30T19:00Z,Loyola Maryland,Boston University,0.274,0.0
+2026-12-27T21:25Z,mbb,401921291,2026-12-30T19:00Z,Holy Cross,Army,0.481,0.0
+2026-12-27T21:25Z,mbb,401926066,2026-12-30T19:00Z,Nebraska,New Haven,0.989,0.0
+2026-12-27T21:25Z,mbb,401927750,2026-12-30T19:00Z,Rice,Temple,0.538,0.0
+2026-12-27T21:25Z,mbb,401918096,2026-12-30T21:00Z,North Carolina,California,0.682,0.0
+2026-12-27T21:25Z,mbb,401920580,2026-12-30T21:00Z,DePaul,Seton Hall,0.444,0.0
+2026-12-27T21:25Z,mbb,401921248,2026-12-30T21:00Z,Navy,Lafayette,0.743,0.0
+2026-12-27T21:25Z,mbb,401921891,2026-12-30T21:00Z,Ohio State,Oregon,0.758,0.0
+2026-12-27T21:25Z,wbb,401928875,2026-12-30T17:00Z,George Mason,Dayton,0.789,0.0
+2026-12-27T21:25Z,wbb,401923026,2026-12-30T18:00Z,Seton Hall,Creighton,0.496,0.0
+2026-12-27T21:25Z,wbb,401926090,2026-12-30T18:00Z,Lafayette,Navy,0.148,0.0
+2026-12-27T21:25Z,wbb,401927628,2026-12-30T18:00Z,Temple,Charlotte,0.893,0.0
+2026-12-27T21:25Z,wbb,401919471,2026-12-30T19:00Z,Lehigh,American University,0.925,0.0
+2026-12-27T21:25Z,wbb,401919540,2026-12-30T19:00Z,Colgate,Bucknell,0.409,0.0
+2026-12-27T21:25Z,wbb,401923832,2026-12-30T19:00Z,Longwood,Presbyterian,0.931,0.0
+2026-12-27T21:25Z,wbb,401922064,2026-12-30T21:00Z,Maryland,Minnesota,0.455,0.0
+2026-12-27T21:25Z,wbb,401922867,2026-12-30T21:00Z,Utah,Houston,0.783,0.0
