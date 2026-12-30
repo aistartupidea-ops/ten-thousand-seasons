@@ -1,8 +1,8 @@
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Link previews need full addresses. Set VITE_SITE_URL when building for a real domain.
-const site = (process.env.VITE_SITE_URL ?? '').replace(/\/$/, '')
+// Link previews need full addresses. Set VITE_SITE_URL to use a different domain.
+const site = (process.env.VITE_SITE_URL ?? 'https://tenthousandseasons.com').replace(/\/$/, '')
 const absoluteImage = (): Plugin => ({
   name: 'absolute-og-image',
   transformIndexHtml: (html) => html.replace('content="/og.png"', `content="${site}/og.png"`),
